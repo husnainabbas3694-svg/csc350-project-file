@@ -1,0 +1,8 @@
+Flight Delay Analysis - December 2025
+Source file: us_ontime_2025_12.csv (uploaded by user)
+Original rows: 44954
+Original columns: 12
+raw.csv: source data preserved as read.
+clean.csv: full dataset; text normalized, month parsed, exact duplicates removed, and rate columns added. Missing arrival-delay averages are retained because those rows have zero on_time and zero late_30 counts (no arrival observations for which to calculate an average).
+sample_5000.csv: reproducible random sample (random_state=42) of up to 5,000 rows.
+Important limitation: rows are monthly summaries by carrier, flight number, origin, and destination; they are not individual flight-level records.
